@@ -1,5 +1,10 @@
+@font-face {
+  font-family: "VictorMono-Medium";
+  src: url("VictorMono-Medium.ttf") format("truetype");
+}
+
 a {
-  color: #f2c12e;
+  color: #d9483b;
 }
 
 a:visited {
@@ -9,13 +14,14 @@ a:visited {
 body {
   background-color: #000507;
   color: #a0cecb;
-  font-family: monospace;
-  font-size: 1.5em;
+  font-family: "VictorMono-Medium";
+  font-size: 0.8em;
   margin-bottom: 5em;
   margin-left: auto;
   margin-right: auto;
   margin-top: auto;
-  width: 40%;
+  /* text-wrap: balance; */
+  width: 50%;
 }
 
 /* Small screens */
@@ -28,7 +34,7 @@ body {
   }
 
   h1,h2,h3 {
-    font-size: 1rem;
+    font-size: 1em;
   }
 
   h1 {
@@ -36,21 +42,32 @@ body {
   }
 }
 
+code {
+  font-size: 1.25em;
+}
+
 h1,h2,h3 {
   margin-top: 2em;
 }
 
 img {
-  width: 100%;
   margin: 1em;
+  width: 100%;
 }
+
+/* ol, ul { */
+/*   list-style-position: inside; */
+/*   padding-left: 0; */
+/* } */
 
 pre {
   background-color: #030303;
-  margin-bottom: 2em;
+  border-style: solid;
+  border-width: 1px;
+  margin-bottom: 3em;
   margin-left: 1em;
-  margin-top: 2em;
-  padding: 1em;
+  margin-top: 3em;
+  padding: 2em;
 }
 
 code {

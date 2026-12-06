@@ -18,18 +18,14 @@ Documentation is at <https://hexdocs.pm/elixir>.
 
 ## Types
 
--   **Integers**, which may include binary, octal, or hexadecimal.
-
--   **Floats**, which also support `e` notation.
-
--   **Atoms**, similar to Erlang atoms, is a constant whose value is the name. They are prefixed with
+- **Integers**, which may include binary, octal, or hexadecimal.
+- **Floats**, which also support `e` notation.
+- **Atoms**, similar to Erlang atoms, is a constant whose value is the name. They are prefixed with
     `:`, e.g. `:foo` or `:bar`.
-
--   **Booleans**, which are `true` and `false`. Everything evaluates as `true` except for `false` and
+- **Booleans**, which are `true` and `false`. Everything evaluates as `true` except for `false` and
     `nil`. Boolean values may also be written as atoms, `:true` and `:false`. `||` and `&&` and `!`
     are relevant operators . `and` and `or` also exist but require the first argument be a boolean.
-
--   Strings are represented as **binaries** and use "double quotes" and are UTF-8.
+- Strings are represented as **binaries** and use "double quotes" and are UTF-8.
 
     String interpolation can be done with `#{}`.
 
@@ -48,7 +44,7 @@ Documentation is at <https://hexdocs.pm/elixir>.
 
         'hello' = [104, 101, 108, 108, 111]
 
--   **Lists** can contain multiple types.
+- **Lists** can contain multiple types.
 
         [123, "abc", :foo]
 
